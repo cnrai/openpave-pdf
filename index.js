@@ -930,8 +930,7 @@ var DARK_SAMPLE = {
         { type: "h1", text: "Contact" },
         { type: "callout", accent: true, lines: [
           "**C&R Wise AI Limited**",
-          "**Anne So**, Chief Strategy Officer",
-          "**Email:** anne.so@candrholdings.com"
+          "**Prepared by:** C&R Strategy Office"
         ]},
         { type: "blockquote", text: "**Note:** This proposal is valid for 3 months from the date of issue." }
       ]
@@ -979,7 +978,7 @@ var LIGHT_SAMPLE = {
       "**Pilot Scope:** Define MVP scope"
     ]},
     { type: "callout", variant: "info", lines: [
-      "**Document Prepared By:** Anne So, C&R Wise AI Limited",
+      "**Document Prepared By:** C&R Wise AI Limited",
       "**Date:** March 2026"
     ]}
   ]
